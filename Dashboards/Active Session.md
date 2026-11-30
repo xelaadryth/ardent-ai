@@ -20,10 +20,14 @@
 	- [[Iiko]] - Eventual third ideal - correct the falsehoods of the past
 		- Find the spiritual realm
 		- Speak the First Ideal
+	- [[Renna Palir]] - Seek truth
+	- [[Gorlo]] - Remember the forgotten
+	- [[Varo Four-Knives]] - Be dependable
 # Upcoming
 
 - In the streets:
 	- Parshmen, slaves, colorful fabrics and dyes
+	- Colorful street fresco on the stone walls
 - Places in [[Bodenar]], City of Colors
 	- Waterfalls from the mountains nearby behind the palace, rainbow can often be seen over the palace, painted in multiple colors.
 	- The Quay (Key, Kay, Kway) - Public docks, with a watergate that leads to Jal's Palace
@@ -45,6 +49,7 @@
 		- Slave ledgers have [[Mallow]] and [[Khria]]'s parents' names, never told her and said they were lost at sea traveling to the Reshi Isles to visit relatives. Sold to Thaylenah ships.
 		- Unkalaki relatives of [[Darren]]
 		- Alethi war-slaves [[Dillind]] and [[Tien]] (age 17)
+		- Sold to the warcamps in the Shattered Plains
 	- [[Beric Quinn]] and some other freedom fighters looking to free Unkalaki slaves and get them passage with a merchant caravan to the south, to Thaylenah. But they'd be branded. Maybe [[Beric Quinn]] mistaken for [[Szeth-son-son-Vallano]]
 	- Repaint the palace again even though they just repainted it last year, dangerous and tiring work
 - Quests
