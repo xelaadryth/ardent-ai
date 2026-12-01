@@ -19,6 +19,5 @@ Local gossip and technical circles report that the project is led by a brilliant
 
 # Notable Figures
 - [[Vorn]]: Technical lead (or current public face).
-- [[Ilsh]]: Spren researcher.
 - [[Kuma]]: Technical observer seeking his mother.
 - The Thaylen Impostor: A [[Bloodmarks]] plant masquerading as the project head.

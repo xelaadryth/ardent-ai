@@ -1,6 +1,19 @@
 <!-- QueryToSerialize: TABLE file.frontmatter["fc-date"] AS "Date", fc-category AS "Type", status AS "Status" FROM "08 Events" OR "41 History" SORT file.frontmatter["fc-date"] DESC -->
 <!-- SerializedQuery: TABLE file.frontmatter["fc-date"] AS "Date", fc-category AS "Type", status AS "Status" FROM "08 Events" OR "41 History" SORT file.frontmatter["fc-date"] DESC -->
 
+| File                                                             | Date        | Type       | Status    |
+| ---------------------------------------------------------------- | ----------- | ---------- | --------- |
+| [[The Vengeance Pact]]         | 1167-01-01  | Historical | completed |
+| [[Fall of the Hierocracy]] | 0673-01-01  | Historical | completed |
+| [[Human Arrival]]                   | -5825-01-01 | Historical | completed |
+| [[Aharietiam]]                         | -3300-01-01 | Historical | completed |
+| [[Day of Recreance]]             | -230-01-01  | Historical | completed |
+
+
+<!-- SerializedQuery END -->
+
+<!-- SerializedQuery: TABLE file.frontmatter["fc-date"] AS "Date", fc-category AS "Type", status AS "Status" FROM "08 Events" OR "41 History" SORT file.frontmatter["fc-date"] DESC -->
+
 | File                                                                                                | Date        | Type       | Status    |
 | --------------------------------------------------------------------------------------------------- | ----------- | ---------- | --------- |
 | [[1173-09-04 Veden Civil War]]                             | 1173-09-04  | Historical | planned   |

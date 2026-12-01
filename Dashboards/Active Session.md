@@ -1,5 +1,7 @@
 - Current Arc: [[04 Bodenar Arc]]
 - Last Session: [[033 Battle with Johb]]
+# TODO
+- Figure out what to do with all these extra characters; set up some kind of organization, base, or network
 # Reminders
 - [[NPC Name Repository]], [[Minor NPCs]]
 - Curses and swears
@@ -23,6 +25,16 @@
 	- [[Renna Palir]] - Seek truth
 	- [[Gorlo]] - Remember the forgotten
 	- [[Varo Four-Knives]] - Be dependable
+
+|        | Insight | Perception | Notes           |
+| ------ | ------- | ---------- | --------------- |
+| Iiko   | 6       | 6          | Renna 5, 3      |
+| N'tal  | 5       | 5          |                 |
+| Nolnin | 1       | 1          | No Skill Points |
+| Galeth | 5       | 3          |                 |
+| Fina   | 5       | 3          | Level 6?        |
+| Mallow | 3       | 6          |                 |
+
 # Upcoming
 
 - In the streets:
@@ -35,14 +47,18 @@
 	- [[The Prismatic Palette]]
 	- The Stormsewers - Temple/Jalace area guarded when it's not Highstorming.
 	- Highprince's Palace, colloquially the Jalace (Jal's Palace)
-		- [[Khria]] looking for revenge on [[Grand Justicar Malice]], illusion as a guard or assistant on the day of the fight with [[Grand Justicar Malice]]
+		- [[Khria]] looking for revenge on [[Grand Justicar Malice]], illusion as the Veden artifabrian Aria
 		- Highprince Jal Malal fights with Malice, but gets assassinated by [[Szeth-son-son-Vallano]]
 		- Books in the palace about the historical bloodlines in [[Nuria]], history, boring stuff, [[Iiko]] remembers scribing those. Advisors became an important part of the government gradually over the course of years, like [[Grand Advisor Thalor]]
 - Rumors
 	- No [[Bloodmarks]] treachery in the area; it's home turf and they don't want to cause a ruckus, lots of spanreeds to send orders and people elsewhere up the river. Commonfolk just think that travel is dangerous in general.
+	- A bunch of artifabrians are sailing UP the river without towlines; rumors of a Lightship with a famous Thaylen artifabrian (Higuma)
+		- [[Higuma]] pretender with light-blue eyes, but Thaylen. Just a con artist trying to leech on her fame and steal the Nurian gems, but failed and got caught up in the act and is now kind of trapped. Real name is Ktska
+		- Aria (Khria) pretending to be an artifabrian but really just convinced the fake Higuma that a lady-in-waiting was useful to pretend to be more important when Higuma was discovered to be fake
+		- [[Vorn]] - Technical lead, but gullible and deferent to [[Higuma]], blinded by idol worship
 	- [[Zabriel]] has been missing a long time, quirky merchant
-	- Acting troupe is in town, with [[Hoid]] and [[Dahmian]]
-		- Hoid has the Sixth Word, and is right where he needs to be
+	- Acting troupe is in town, a re-enactment of Bladelight Dreams, where a lighteyed swordsman retires to the Ardentia as a weaponsmaster, but takes up arms to protect their nobleman. When they fall in love, the nobleman of keen intellect also takes the vows, and the two spend the rest of their days peacefully studying. With [[Hoid]] and [[Dahmian]]
+		- Hoid has the Sixth Word, and is right where he needs to be, bringing Dahmian
 	- Highprince Jal Mala hasn't been seen lately, staying in his palace with some foreign dignitaries, but spending a lot of money
 	- Highprince Evinor in the west was assassinated by a short Shin man glowing and wearing white robes, who can run on walls. Just like the phantom murder of Gavilar 5 years ago (1167)
 	- Slave trade in [[Bodenar]] is booming with Unkalaki, rumors say they are heathens who worship spirits and the Waters of Life instead of The Almighty.
@@ -66,8 +82,8 @@
 	- [[Nurian Gems]]
 - [[Bloodmarks]] plans
 	- How do we get royal Nurian blood of Night? Strengthens Nurian gems so they don't shatter and can flare without cracking.
-	- Kidnap the king of Nuria?
-	- Use the Nurian gems to rip open gates following the instructions of [[Axindweth]], a full Feruchemist and a member of the [[Bloodmarks]] that escapes with an important gemstone glowing a deep, blood-red light
+		- Kidnap the king of Nuria?
+	- Use the Nurian gems to rip open the gates of Braize following the instructions of [[Axindweth]], a full Feruchemist and a member of the [[Bloodmarks]] that escapes with an important gemstone glowing a deep, blood-red light
 		- Weight, speed, senses, strength, mental speed, warmth, memories, wakefulness, fortune, investiture (+2 ranks)
 
 - Level 8
@@ -135,4 +151,3 @@
 	- [[Kuma]]'s mom [[Higuma]]
 	- [[Dillind]] wants to study to be a surgeon
 	- [[Ghostbloods]] sending [[Shallan Davar]] to apprentice with [[Jasnah Kholin]] (assassin)
-	- 
