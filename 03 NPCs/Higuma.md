@@ -13,7 +13,7 @@ location: "[[Bodenar]]"
 ---
 
 # Description
-A brilliant Nurian artifabrian and the mother of [[Kuma]]. Though she is ethnically Nurian, she possesses the height and features that allow her to easily pass as an Alethi lighteyes, with crystal blue eyes.s
+A brilliant Nurian artifabrian and the mother of [[Kuma]], married to Shira. Though she is ethnically Nurian, she possesses the height and features that allow her to easily pass as an Alethi lighteyes, with crystal blue eyes.s
 
 # Appearance
 Higuma has a regal bearing with dark, intelligent eyes and hair often kept in complex Alethi braids. 

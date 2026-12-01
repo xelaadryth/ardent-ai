@@ -26,15 +26,18 @@
 	- [[Gorlo]] - Remember the forgotten
 	- [[Varo Four-Knives]] - Be dependable
 
-|        | Insight | Perception | Notes           |
-| ------ | ------- | ---------- | --------------- |
-| Iiko   | 6       | 6          | Renna 5, 3      |
-| N'tal  | 5       | 5          |                 |
-| Nolnin | 1       | 1          | No Skill Points |
-| Galeth | 5       | 3          |                 |
-| Fina   | 5       | 3          | Level 6?        |
-| Mallow | 3       | 6          |                 |
+|        | Insight | Perception | Notes      |
+| ------ | ------- | ---------- | ---------- |
+| Iiko   | 6       | 6          | Renna 5, 3 |
+| N'tal  | 5       | 5          |            |
+| Nolnin | 1       | 1          |            |
+| Galeth | 5       | 3          |            |
+| Fina   | 6       | 3          | Level 6?   |
+| Mallow | 3       | 6          |            |
 
+- Kadas, guard with the group
+	- Galan
+- Elista - Jokasha Monastery - Veristitalians
 # Upcoming
 
 - In the streets:
@@ -51,22 +54,22 @@
 		- Highprince Jal Malal fights with Malice, but gets assassinated by [[Szeth-son-son-Vallano]]
 		- Books in the palace about the historical bloodlines in [[Nuria]], history, boring stuff, [[Iiko]] remembers scribing those. Advisors became an important part of the government gradually over the course of years, like [[Grand Advisor Thalor]]
 - Rumors
-	- No [[Bloodmarks]] treachery in the area; it's home turf and they don't want to cause a ruckus, lots of spanreeds to send orders and people elsewhere up the river. Commonfolk just think that travel is dangerous in general.
+	- * No [[Bloodmarks]] treachery in the area; it's home turf and they don't want to cause a ruckus, lots of spanreeds to send orders and people elsewhere up the river. Commonfolk just think that travel is dangerous in general.
 	- A bunch of artifabrians are sailing UP the river without towlines; rumors of a Lightship with a famous Thaylen artifabrian (Higuma)
 		- [[Higuma]] pretender with light-blue eyes, but Thaylen. Just a con artist trying to leech on her fame and steal the Nurian gems, but failed and got caught up in the act and is now kind of trapped. Real name is Ktska
 		- Aria (Khria) pretending to be an artifabrian but really just convinced the fake Higuma that a lady-in-waiting was useful to pretend to be more important when Higuma was discovered to be fake
 		- [[Vorn]] - Technical lead, but gullible and deferent to [[Higuma]], blinded by idol worship
-	- [[Zabriel]] has been missing a long time, quirky merchant
-	- Acting troupe is in town, a re-enactment of Bladelight Dreams, where a lighteyed swordsman retires to the Ardentia as a weaponsmaster, but takes up arms to protect their nobleman. When they fall in love, the nobleman of keen intellect also takes the vows, and the two spend the rest of their days peacefully studying. With [[Hoid]] and [[Dahmian]]
+	- * [[Zabriel]] has been missing a long time, quirky merchant
+	- * Acting troupe is in town, a re-enactment of Bladelight Dreams, where a lighteyed swordsman retires to the Ardentia as a weaponsmaster, but takes up arms to protect their nobleman. When they fall in love, the nobleman of keen intellect also takes the vows, and the two spend the rest of their days peacefully studying. With [[Hoid]] and [[Dahmian]]
 		- Hoid has the Sixth Word, and is right where he needs to be, bringing Dahmian
-	- Highprince Jal Mala hasn't been seen lately, staying in his palace with some foreign dignitaries, but spending a lot of money
-	- Highprince Evinor in the west was assassinated by a short Shin man glowing and wearing white robes, who can run on walls. Just like the phantom murder of Gavilar 5 years ago (1167)
-	- Slave trade in [[Bodenar]] is booming with Unkalaki, rumors say they are heathens who worship spirits and the Waters of Life instead of The Almighty.
+	- * Highprince Jal Mala hasn't been seen lately, staying in his palace with some foreign dignitaries, but spending a lot of money
+	- * Highprince Evinor in the west was assassinated by a short Shin man glowing and wearing white robes, who can run on walls. Just like the phantom murder of Gavilar 5 years ago (1167)
+	- * Slave trade in [[Bodenar]] is booming with Unkalaki, rumors say they are heathens who worship spirits and the Waters of Life instead of The Almighty.
 		- Slave ledgers have [[Mallow]] and [[Khria]]'s parents' names, never told her and said they were lost at sea traveling to the Reshi Isles to visit relatives. Sold to Thaylenah ships.
 		- Unkalaki relatives of [[Darren]]
 		- Alethi war-slaves [[Dillind]] and [[Tien]] (age 17)
 		- Sold to the warcamps in the Shattered Plains
-	- [[Beric Quinn]] and some other freedom fighters looking to free Unkalaki slaves and get them passage with a merchant caravan to the south, to Thaylenah. But they'd be branded. Maybe [[Beric Quinn]] mistaken for [[Szeth-son-son-Vallano]]
+	- * [[Beric Quinn]] and some other freedom fighters looking to free Unkalaki slaves and get them passage with a merchant caravan to the south, to Thaylenah. But they'd be branded. Maybe [[Beric Quinn]] mistaken for [[Szeth-son-son-Vallano]]
 	- Repaint the palace again even though they just repainted it last year, dangerous and tiring work
 - Quests
 	- [[Ghostbloods]] plan a heist on the [[1172-03-01 The Experimental Lightship]], which will go right to the Highprince's dock
