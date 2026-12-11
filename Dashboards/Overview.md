@@ -147,6 +147,8 @@
 
 | File                                                                                          | Arc                                                           | Status    |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | --------- |
+| [[033 Battle with Johb]]                                 | [[03 Shadesmar Arc]]             | completed |
+| [[032 The New Consortium]]                             | [[03 Shadesmar Arc]]             | completed |
 | [[031 Into the Physical Realm]]                   | [[03 Shadesmar Arc]]             | completed |
 | [[030 Infiltration Preparations]]               | [[03 Shadesmar Arc]]             | completed |
 | [[029 Three Ship Ambush]]                               | [[03 Shadesmar Arc]]             | completed |
