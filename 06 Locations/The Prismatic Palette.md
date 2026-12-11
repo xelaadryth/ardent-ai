@@ -19,7 +19,7 @@ The shop is meticulously clean and smells faintly of sharp chemical solvents and
 # Notable Features
 - **The Pigment Gallery**: The front room showcases a stunning array of inks and dyes, used to vet the tastes and social standing of potential clients.
 - **The Drying Racks**: A specialized chamber where fabrics are treated; the heavy ventilation system is designed to mask the more acrid scents of [[Cremwidow Poison]] refinement.
-- **The Private Showroom**: A plush, soundproofed room at the back of the shop used for "consultations" with wealthy patrons. It is the primary meeting spot for the [[Ghostbloods]].
+- **The Dye Rooms**: A cold stone, soundproofed room at the back of the shop used for storage and dye processing. It is the primary meeting spot for the [[Ghostbloods]].
 
 # Inhabitants
 - [[Koloko]]: The proprietor and master chemist.
