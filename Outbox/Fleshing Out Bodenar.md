@@ -1,0 +1,65 @@
+Add location and NPC pages for the important information I'm introducing below. Remember to NOT delete existing information from existing pages, but to instead augment the pages with additional info when appropriate. Not every introduced person or place needs its own page, but the factions, locations, and people the party will likely need to interact with should be included and fleshed out with details. Here is the new information:
+# Session Notes
+- Kadas, guard with the group
+	- Meet with the rebel Galan at the Barrel Sluice, tell him Kadas sent you
+- Elista - Jokasha Monastery - Veristitalians
+# Upcoming
+
+- In the streets:
+	- Parshmen, slaves, colorful fabrics and dyes
+	- Colorful street fresco on the stone walls
+- Places in [[Bodenar]], City of Colors
+	- Waterfalls from the mountains nearby behind the palace, rainbow can often be seen over the palace, painted in multiple colors.
+	- The Quay (Key, Kay, Kway) - Public docks, with a watergate that leads to Malal's Palace
+	- The Temples - Carved into the rock, next to the Jalace; ardents directly involved in politics claiming religious backing.
+	- [[The Prismatic Palette]]
+	- The Stormsewers - Temple/Jalace area guarded when it's not Highstorming.
+	- Highprince's Palace, Malal's Palace
+		- [[Khria]] looking for revenge on [[Grand Justicar Malice]], illusion as the Veden artifabrian Aria
+		- Highprince Jal Malal fights with Malice, but gets assassinated by [[Szeth-son-son-Vallano]]
+		- Books in the palace about the historical bloodlines in [[Nuria]], history, boring stuff, [[Iiko]] remembers scribing those. Advisors became an important part of the government gradually over the course of years, like [[Grand Advisor Thalor]]
+- Options
+	- Rebels (The Low Tide) - meet at the Barrel Sluice
+		- "Water's rising past the low step" "Keep your boots dry and mind the sluice"
+		- Powers a small mill that mills flour from lavis grain
+		- Smuggles contraband and messages inside flour/grain sacks
+		- Two entrances to secret area; close sluice gate and drains stone stairway and remove the fake bars to reveal a secret door and chamber to a stone basement for long term ale storage. Used when transporting large goods.
+		- Barrel with a secret latch that holds a ladder down a trapdoor to the secret stone basement. Used for everyday visitation.
+	- Explore the storm sewers
+		- Guards shoo them away from certain areas, tell them it's dangerous and there are scavengers and killers down here (Bloodmarks cleanup crews killing witnesses); dissuade adventurers
+	- Check out the Storied Steel Players
+		- The play is called "Price of a Crown"
+		- Quartered at the Second Prism, but the first performance will be for the Highprince at Malal Palace (the Malace)
+		- [[Hoid]] narrating, [[Dahmian]] performing
+		- Dahmian likes the city for the "Sevenspice Broth" made with spindleseed pepper (pungent black seeds) with sharp citrusy heat, vath root (earthy tuber with pepper umami and smoky aroma), with lavis noodles. Foreigners will ask for mild spicy, regulars ask for "stain it dark" meaning double spindleseed (not spicier, earthier)
+	- Lightship - "The Night's Tide" for its silence
+		- Meet Higuma, Vorn, and Aria
+		- Red Pier for a quick stop at Cinderslip for repairs alongside the coal barges to swap some valves
+		- Harbormaster Building - The Brasshouse. Signal tower crowned by a brass belltower. Clerks log tonnage, inspect shipping manifests (orders signed by the Highprince himself)
+		- Watergate - Guard station manned by town guards loyal to the Bloodmarks
+- Rumors
+	- A bunch of artifabrians are sailing UP the river without towlines; rumors of a Lightship with a famous Thaylen artifabrian (Higuma)
+		- [[Higuma]] pretender with light-blue eyes, but Thaylen. Just a con artist trying to leech on her fame and steal the Nurian gems, but failed and got caught up in the act and is now kind of trapped. Real name is Ktska
+		- Aria ([[Khria]]) pretending to be an artifabrian but really just convinced the fake Higuma that a lady-in-waiting was useful to pretend to be more important when Higuma was discovered to be fake
+		- [[Vorn]] - Technical lead, but gullible and deferent to [[Higuma]], blinded by idol worship
+	- Repaint the palace again even though they just repainted it last year, dangerous and tiring work
+	- * Acting troupe (Storied Steel Players) is in town, a re-enactment of "Price of a Crown". With [[Hoid]] narrating and [[Dahmian]] acting as Gavilar, who only loses because of trickery with ropes.
+		- Hoid has the Sixth Word, and is right where he needs to be, bringing Dahmian
+	- * No [[Bloodmarks]] treachery in the area; it's home turf and they don't want to cause a ruckus, lots of spanreeds to send orders and people elsewhere up the river. Commonfolk just think that travel is dangerous in general.
+	- * [[Zabriel]] has been missing a long time, quirky merchant
+	- * Highprince Jal Mala hasn't been seen lately, staying in his palace with some foreign dignitaries, but spending a lot of money
+	- * Highprince Evinor in the west was assassinated by a short Shin man glowing and wearing white robes, who can run on walls. Just like the phantom murder of Gavilar 5 years ago (1167)
+	- * Slave trade in [[Bodenar]] is booming with Unkalaki, rumors say they are heathens who worship spirits and the Waters of Life instead of The Almighty.
+		- Slave ledgers have [[Mallow]] and [[Khria]]'s parents' names, never told her and said they were lost at sea traveling to the Reshi Isles to visit relatives. Sold to Thaylenah ships.
+		- Unkalaki relatives of [[Darren]]
+		- Alethi war-slaves [[Dillind]] and [[Tien]] (age 17)
+		- Sold to the warcamps in the Shattered Plains
+	- * [[Beric Quinn]] and some other freedom fighters looking to free Unkalaki slaves and get them passage with a merchant caravan to the south, to Thaylenah. But they'd be branded. Maybe [[Beric Quinn]] mistaken for [[Szeth-son-son-Vallano]]
+- Quests
+	- [[Ghostbloods]] plan a heist on the [[1172-03-01 The Experimental Lightship]], which will go right to the Highprince's dock
+		- [[Vorn]] - sailed to [[Tomat]], took the lightship "New Dawn" to [[Bodenar]]; many refugees stayed in [[Tomat]] but some fled further into Jah Keved
+		- [[Higuma]] - the Thaylen fake is in [[Bodenar]], guest of [[Grand Justicar Malice]], real one is in Thaylenah and looks Alethi
+		- Some new blood for the job: [[Nathaniel]] who wants protection from an organization
+		- Deep cover agent named Aria ([[Khria]]) trying to sneak into the Jalace
+	- [[Beric Quinn]] trying to free Unkalaki slaves
+		- Alethi war prisoners (maybe [[Tien]] and [[Dillind]]?)
