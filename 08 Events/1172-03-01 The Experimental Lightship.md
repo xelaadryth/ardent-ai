@@ -12,7 +12,7 @@ session:
 ---
 
 # Description
-A high-intensity demonstration in docks of [[Bodenar]] featuring a Thaylen-designed vessel powered by a [[Nurian Gems]] core. The squad investigates it as they hear that [[Higuma]] is a lead artifabrian on the project.
+A high-intensity demonstration in docks of [[Bodenar]] featuring a Thaylen-designed vessel powered by a [[Nurian Gems]] core. The squad investigates it as they hear that [[Higuma]] is a lead artifabrian on the project. The ship is named "Night's Tide" for being so quiet
 
 # Rumors and Intrigue
 Local gossip and technical circles report that the project is led by a brilliant Alethi-appearing woman named [[Higuma]]. However, the figure appearing at the harbor to direct the final tests is a Thaylen artifabrian (an impostor sent by the [[Bloodmarks]]), a discrepancy that has raised suspicion among those who knew the original project leads.
