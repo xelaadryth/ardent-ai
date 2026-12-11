@@ -1,0 +1,1 @@
+I have created the location page for Bodenar, the faction front for The Prismatic Palette, and NPC pages for Akihilu'aiana'lukihu'lamikar and Darren to capture the new information.

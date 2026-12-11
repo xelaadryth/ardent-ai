@@ -5,13 +5,13 @@ tags:
   - "#location"
   - "#jah_keved"
   - "#trading_hub"
-last_updated: 2024-05-30T12:00:00
+last_updated: 2026-07-28T12:00:00
 location: "[[Jah Keved]]"
 ---
 # Bodenar, City of Colors
 
 ## Overview
-The capital city of Highprince Jal Malal's highprincedom in northeastern Jah Keved, built like a stepped amphitheater into the mountain slopes where river headwaters plunge over sheer cliffs. Perpetual waterfall mist creates constant rainbows, which combine with prism-glazed plaster, mineral-veined rock carvings, and vibrant textile exports to give the city its name. 
+The capital city of Highprince Jal Malal's highprincedom in northeastern Jah Keved, built like a stepped amphitheater into the mountain slopes where river headwaters plunge over sheer cliffs. Perpetual waterfall mist creates constant rainbows, which combine with prism-glazed plaster, mineral-veined rock carvings, and vibrant textile exports to give the city its name.
 
 Beneath its bright Vorin facade, Bodenar is secretly ruled by [[Grand Justicar Malice]] and the [[Bloodmarks]], who are currently winning a shadow war against the local [[Ghostbloods]] over off-world [[Nurian Gems]] smuggled through the nearby Horneater Peaks perpendicularity—while trafficking subdued Unkalaki captives to the Shattered Plains by the wagonload.
 

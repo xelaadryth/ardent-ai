@@ -6,7 +6,7 @@ tags:
   - "#revolar"
   - "#stoneweave"
   - "#ghostbloods"
-last_updated: 2024-05-28T10:00:00
+last_updated: 2026-05-28T10:00:00
 location: "[[Bodenar]]"
 ---
 
