@@ -13,7 +13,6 @@ This document serves as a repository for unused NPC names. Once a name from this
 
 # Alethi Darkeyes
 - Ralin
-- Joven
 - Moran
 - Lekka
 - Pidden
@@ -33,6 +32,9 @@ This document serves as a repository for unused NPC names. Once a name from this
 - Meszt
 - Kroy
 - Zora
+- Aytal
+- Poyt
+- Razit
 
 # Soldiers
 - Sergeant Dren

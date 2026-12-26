@@ -36,10 +36,23 @@
 | Mallow | 3       | 6          |            |
 
 - Kadas, guard with the group
-	- Galan
 - Elista - Jokasha Monastery - Veristitalians
+- Galan - Leader of the resistance (The Low Tide)
+	- Two people under him
+	- Lots of friends but few committed to the cause
+- Joven - Leader of the Storied Steel Players
+	- Complication: Believes Iiko (The Great Malofina) to be protecting him, believes too much
 # Upcoming
 
+- NPC Activities
+	- Atlas - News of a new member of the Skybreakers active in the area, hunting the Sons of Honor (killed Amaram)
+		- Distract [[Helaran]]
+		- Saw boats in the hidden cove but loaded with rocks, not slaves
+	- Beric - Joining with Galan, staying out of the way in the town that doesn't like Shin
+	- Gorlo - Scouting local criminals, small time street rats, organized groups had been crushed or recruited by the Bloodmarks months ago
+	- Renna - Local lighteyed circles, some kind of ball to celebrate some artifabrian thing but just an excuse to gather and party
+	- Varo - Checking the loyalty of former friends at the Quay. Famed lightship "The Night's Tide" set to arrive soon. Will go through the watergate to Malal's Palace
+	- Yerda - Running the front
 - In the streets:
 	- Parshmen, slaves, colorful fabrics and dyes
 	- Colorful street fresco on the stone walls
@@ -54,7 +67,7 @@
 		- Highprince Jal Malal fights with Malice, but gets assassinated by [[Szeth-son-son-Vallano]]
 		- Books in the palace about the historical bloodlines in [[Nuria]], history, boring stuff, [[Iiko]] remembers scribing those. Advisors became an important part of the government gradually over the course of years, like [[Grand Advisor Thalor]]
 - Options
-	- Rebels (The Low Tide) - meet at the Barrel Sluice
+	- Rebels (The Low Tide) - meet at the [[Barrel Sluice]]
 		- "Water's rising past the low step" "Keep your boots dry and mind the sluice"
 		- Powers a small mill that mills flour from lavis grain
 		- Smuggles contraband and messages inside flour/grain sacks
@@ -62,17 +75,36 @@
 		- Barrel with a secret latch that holds a ladder down a trapdoor to the secret stone basement. Used for everyday visitation.
 	- Explore the storm sewers
 		- Guards shoo them away from certain areas, tell them it's dangerous and there are scavengers and killers down here (Bloodmarks cleanup crews killing witnesses); dissuade adventurers
-	- Check out the Storied Steel Players
+	- Check out the [[Storied Steel Players]]
 		- The play is called "Price of a Crown"
 		- Quartered at the Second Prism, but the first performance will be for the Highprince at Malal Palace (the Malace)
 		- [[Hoid]] narrating, [[Dahmian]] performing
 		- Dahmian likes the city for the "Sevenspice Broth" made with spindleseed pepper (pungent black seeds) with sharp citrusy heat, vath root (earthy tuber with pepper umami and smoky aroma), with lavis noodles. Foreigners will ask for mild spicy, regulars ask for "stain it dark" meaning double spindleseed (not spicier, earthier)
-	- Lightship - "The Night's Tide" for its silence
-		- Meet Higuma, Vorn, and Aria
-		- Red Pier for a quick stop at Cinderslip for repairs alongside the coal barges to swap some valves
+	- [[Darren]] and the Unkalaki
+		- People going missing, sold into slavery on ships that go out to sea and around to the Shattered Plains
+		- Actually being sent under the palace, ships are laden with the stone and sold to the Herdazians
+	- Lightship - "The Night's Tide" for its silence [[The Lightship's Secret]]
 		- Harbormaster Building - The Brasshouse. Signal tower crowned by a brass belltower. Clerks log tonnage, inspect shipping manifests (orders signed by the Highprince himself)
+		- Red Pier for a quick stop at Cinderslip for repairs alongside the coal barges to swap some blown valves; pressure and force higher than expected. Also a small Bloodmarks presence here that is very small, tight, and professional
+			- Replace the regular gems with overclocked Nurian gems
+		- Also good fishing here, known for freshwater fish, migratory from the Herdazian Bay and the Steamwater Ocean to the north. Spring smelt is in season as well as other freshwater fish in a dish known as "Forged Fish", hot and spicy smelt
+		- Meet Higuma, Vorn, and Aria (Khria)
 		- Watergate - Guard station manned by town guards loyal to the Bloodmarks
+	- The Royal Gathering
+		- [[Storied Steel Players]] performing
+		- Highprince Jal Malal and those vying for his hand after his late wife passed
+			- Caelia Varn (pale gray) - Favored, well behaved and polite, very in control of herself, unreadable, demure, doesn't actually care for the Highprince at all but doing this out of obligation
+			- Laneal Morrinhom (sapphire blue) - Petty, out to get everyone, sees other women as threats, scarves
+			- Mirelle Astavan (emerald green) ([[Grand Justicar Malice]]) - Blunt, offensive, witty, intelligent, commanding, knuckles in her safehand pouch, from far to the southwest of Jah Keved
+				- Totty - Seeker (copper misting and tin ferring), Mirelle's first lady, middle aged, wears spectacles (pushes them up constantly) and closes her eyes when focusing, no combat abilities but sharp senses
+				- Bracken - Leader of her personal guard - Steelpusher
+				- Anvil - Second of her personal guard - Pewterarm (thug)
+		- Other royals
+			- Nan Bervastin - tall, military looking, but kind of clueless
+			- Nan Vidirish - reddish brown hair, heavyset, abrasive but caring
+			- Tet Elistel - short black hair, young and refined, older brother a philanderer and gambler, essentially ignored
 - Rumors
+	- Herdazian prices for quarried stone are plummeting, not sure where they're getting it from but it's turning almost worthless
 	- A bunch of artifabrians are sailing UP the river without towlines; rumors of a Lightship with a famous Thaylen artifabrian (Higuma)
 		- [[Higuma]] pretender with light-blue eyes, but Thaylen. Just a con artist trying to leech on her fame and steal the Nurian gems, but failed and got caught up in the act and is now kind of trapped. Real name is Ktska
 		- Aria ([[Khria]]) pretending to be an artifabrian but really just convinced the fake Higuma that a lady-in-waiting was useful to pretend to be more important when Higuma was discovered to be fake
