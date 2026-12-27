@@ -10,7 +10,6 @@ last_updated: 2026-07-28T12:00:00
 
 # Description
 An elite acting troupe currently performing in [[Bodenar]]. Their primary production, "Price of a Crown," is a gripping dramatization of political intrigue, treachery, and the cost of power. The troupe is famous for their incredibly realistic duels and battle choreography, which incorporate live steel.
-[[05 Factions/Storied Steel Players|Storied Steel Players]]
 
 # Leadership
 - [[Joven]]: The troupe leader, director, and lead actor of "Price of a Crown."
