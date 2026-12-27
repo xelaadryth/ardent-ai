@@ -1,0 +1,1 @@
+Flesh out the page on the Storied Steel Players. The leader is Joven, and their play is the Price of a Crown. Give me some names and roles for the other actor-fighters in the troupe, and why they're permitted to wield swords and live steel in their plays.
