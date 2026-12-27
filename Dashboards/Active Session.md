@@ -83,10 +83,10 @@
 	- [[Darren]] and the Unkalaki
 		- People going missing, sold into slavery on ships that go out to sea and around to the Shattered Plains
 		- Actually being sent under the palace, ships are laden with the stone and sold to the Herdazians
-	- Lightship - "The Night's Tide" for its silence [[The Lightship's Secret]]
+	- Lightship - "The Night's Tide": [[The Lightship's Secret]] [[1172-03-01 The Experimental Lightship]]
 		- Harbormaster Building - The Brasshouse. Signal tower crowned by a brass belltower. Clerks log tonnage, inspect shipping manifests (orders signed by the Highprince himself)
 		- Red Pier for a quick stop at Cinderslip for repairs alongside the coal barges to swap some blown valves; pressure and force higher than expected. Also a small Bloodmarks presence here that is very small, tight, and professional
-			- Replace the regular gems with overclocked Nurian gems
+			- Bloodmarks were trying to kidnap skilled artifabrians like [[Higuma]], but instead Hura took her place hoping to gain prestige and rewards even though she's inexperienced ("rival to Higuma in Thaylenah")
 		- Also good fishing here, known for freshwater fish, migratory from the Herdazian Bay and the Steamwater Ocean to the north. Spring smelt is in season as well as other freshwater fish in a dish known as "Forged Fish", hot and spicy smelt
 		- Meet Higuma, Vorn, and Aria (Khria)
 		- Watergate - Guard station manned by town guards loyal to the Bloodmarks
@@ -100,9 +100,9 @@
 				- Bracken - Leader of her personal guard - Steelpusher
 				- Anvil - Second of her personal guard - Pewterarm (thug)
 		- Other royals
-			- Nan Bervastin - tall, military looking, but kind of clueless
-			- Nan Vidirish - reddish brown hair, heavyset, abrasive but caring
-			- Tet Elistel - short black hair, young and refined, older brother a philanderer and gambler, essentially ignored
+			- Nan Bervastin Eltorel - tall, military looking, but kind of clueless
+			- Nan Vidirish Distra - reddish brown hair, heavyset, abrasive but caring
+			- Tet Elistel Geldis - short black hair, young and refined, older brother a philanderer and gambler, essentially ignored
 - Rumors
 	- Herdazian prices for quarried stone are plummeting, not sure where they're getting it from but it's turning almost worthless
 	- A bunch of artifabrians are sailing UP the river without towlines; rumors of a Lightship with a famous Thaylen artifabrian (Higuma)
