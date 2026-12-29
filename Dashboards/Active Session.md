@@ -91,9 +91,9 @@
 	- The Royal Gathering
 		- [[Storied Steel Players]] performing
 			- **[[03 NPCs/Dahmian|Dahmian]] - Gavilar**
-			- **Kortan - Sadeas (The Heavy):** A former mercenary who acts as the troupe's combat choreographer and lead armored opponent.
+			- **Kortan - Blackthorn/Dalinar (The Heavy):** A former mercenary who acts as the troupe's combat choreographer and lead armored opponent.
 			- **Felis - Szeth (The Shadow):** An agile acrobat who plays the assassin, skilled in knife-work and deception.
-			- **Yessir - Blackthorn/Dalinar (The Guard):** An imposing actor who provides the physical presence for the crown's soldiers.
+			- **Yessir - Sadeas (The Charming):** A friendly actor who provides the amicability.
 			- **Delsy - Linereader (The Herald):** Linereader that helps the actors practice. She's put out of her job by [[Hoid]] and just helps with lines.
 		- Highprince Jal Malal and those vying for his hand after his late wife passed
 			- Caelia Varn (pale gray) - Favored, well behaved and polite, very in control of herself, unreadable, demure, doesn't actually care for the Highprince at all but doing this out of obligation
