@@ -12,12 +12,12 @@
 | [[1172-02-38 Arriving in Rekka]]                         | 1172-02-38  | Party      | completed |
 | [[1172-02-31 The Darkstone Siege]]                     | 1172-02-31  | Party      | completed |
 | [[1172-02-22 Saving Jory]]                                     | 1172-02-22  | Party      | completed |
-| [[1172-02-20 Dahmian's Promotion Trial]]         | 1172-02-20  | Party      | completed |
 | [[1172-02-20 The Fieldwards Purge]]                   | 1172-02-20  | Party      | completed |
 | [[1172-02-20 The Traitor Investigation]]         | 1172-02-20  | Party      | completed |
-| [[1172-02-19 The Foundry Chase]]                         | 1172-02-19  | Party      | completed |
-| [[1172-02-19 The Cinder Evacuation]]                 | 1172-02-19  | Party      | completed |
+| [[1172-02-20 Dahmian's Promotion Trial]]         | 1172-02-20  | Party      | completed |
 | [[1172-02-19 Sister Reunion]]                               | 1172-02-19  | Party      | completed |
+| [[1172-02-19 The Cinder Evacuation]]                 | 1172-02-19  | Party      | completed |
+| [[1172-02-19 The Foundry Chase]]                         | 1172-02-19  | Party      | completed |
 | [[1172-02-18 The Boutique Confrontation]]       | 1172-02-18  | Party      | completed |
 | [[1172-02-18 The Missing Supplies]]                   | 1172-02-18  | Party      | completed |
 | [[1172-02-17 Meeting at the Whitespine]]         | 1172-02-17  | Party      | completed |

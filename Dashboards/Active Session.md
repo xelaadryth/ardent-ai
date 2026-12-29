@@ -1,7 +1,5 @@
 - Current Arc: [[04 Bodenar Arc]]
 - Last Session: [[033 Battle with Johb]]
-# TODO
-- Figure out what to do with all these extra characters; set up some kind of organization, base, or network
 # Reminders
 - [[NPC Name Repository]], [[Minor NPCs]]
 - Curses and swears
@@ -92,10 +90,11 @@
 		- Watergate - Guard station manned by town guards loyal to the Bloodmarks
 	- The Royal Gathering
 		- [[Storied Steel Players]] performing
-			-  **Kortan (The Heavy):** A former mercenary who acts as the troupe's combat choreographer and lead armored opponent.
-			- **Felis (The Shadow):** An agile acrobat who plays the assassin, skilled in knife-work and deception.
-			- **Delsy (The Herald):** A skilled orator who usually handles narration and props, known for their powerful voice that fills any theater. she's put out of her job by [[Hoid]].
-			- **Yessir (The Guard):** An imposing actor who provides the physical presence for the crown's soldiers.
+			- **[[03 NPCs/Dahmian|Dahmian]] - Gavilar**
+			- **Kortan - Sadeas (The Heavy):** A former mercenary who acts as the troupe's combat choreographer and lead armored opponent.
+			- **Felis - Szeth (The Shadow):** An agile acrobat who plays the assassin, skilled in knife-work and deception.
+			- **Yessir - Blackthorn/Dalinar (The Guard):** An imposing actor who provides the physical presence for the crown's soldiers.
+			- **Delsy - Linereader (The Herald):** Linereader that helps the actors practice. She's put out of her job by [[Hoid]] and just helps with lines.
 		- Highprince Jal Malal and those vying for his hand after his late wife passed
 			- Caelia Varn (pale gray) - Favored, well behaved and polite, very in control of herself, unreadable, demure, doesn't actually care for the Highprince at all but doing this out of obligation
 			- Laneal Morrinhom (sapphire blue) - Petty, out to get everyone, sees other women as threats, scarves
