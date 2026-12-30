@@ -44,8 +44,8 @@
 
 - NPC Activities
 	- Atlas - News of a new member of the Skybreakers active in the area, hunting the Sons of Honor (killed Amaram)
-		- Distract [[Helaran]]
-		- Saw boats in the hidden cove but loaded with rocks, not slaves
+		- Distract [[Helaran]] nicknamed "Hel"
+		- Saw boats in the hidden cove but Unkalaki slaves were loading rocks (marble?), not themselves, weathered and chalky to be processed upriver and eventually exported via Steamwater Ocean
 	- Beric - Joining with Galan, staying out of the way in the town that doesn't like Shin
 	- Gorlo - Scouting local criminals, small time street rats, organized groups had been crushed or recruited by the Bloodmarks months ago
 	- Renna - Local lighteyed circles, some kind of ball to celebrate some artifabrian thing but just an excuse to gather and party
@@ -89,7 +89,7 @@
 		- Meet Higuma, Vorn, and Aria (Khria)
 		- Watergate - Guard station manned by town guards loyal to the Bloodmarks
 	- The Royal Gathering
-		- [[Storied Steel Players]] performing
+		- [[Storied Steel Players]] performing [[1172-02-47 The Price of a Crown]]
 			- **[[03 NPCs/Dahmian|Dahmian]] - Gavilar**
 			- **Kortan - Blackthorn/Dalinar (The Heavy):** A former mercenary who acts as the troupe's combat choreographer and lead armored opponent.
 			- **Felis - Szeth (The Shadow):** An agile acrobat who plays the assassin, skilled in knife-work and deception.

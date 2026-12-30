@@ -8,7 +8,7 @@ tags:
   - "#rescue"
 last_updated: 2024-06-28T12:00:00
 fc-category: Party
-fc-date: 1172-02-22
+fc-date: 1172-02-21
 session: "[[020 Warehouse Rescue]]"
 ---
 # Description
