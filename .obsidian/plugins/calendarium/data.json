@@ -279,7 +279,7 @@
         "defaultLocation": ""
       },
       "current": {
-        "day": 44,
+        "day": 41,
         "month": 1,
         "year": 1172
       },
@@ -503,23 +503,6 @@
           },
           "id": "ID_2a79799a1a6a",
           "note": "04 Sessions/005 Hearthstone.md",
-          "category": "ID_48aaaa094bd8",
-          "sort": {
-            "timestamp": 5e-324,
-            "order": ""
-          },
-          "type": "Date"
-        },
-        {
-          "name": "Meeting Kaizen",
-          "description": null,
-          "date": {
-            "day": 33,
-            "month": 1,
-            "year": 1172
-          },
-          "id": "ID_284aeb0ba90b",
-          "note": null,
           "category": "ID_48aaaa094bd8",
           "sort": {
             "timestamp": 5e-324,
