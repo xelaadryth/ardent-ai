@@ -1,0 +1,1 @@
+Created the NPC page for Axindweth and updated the 'Night' lore page to reflect her connection to the Nurian royal line and the leyline stones.

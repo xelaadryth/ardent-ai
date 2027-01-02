@@ -2,10 +2,18 @@
 type: lore
 status: active
 tags:
-  - "#location"
-last_updated: 2026-10-07T22:20:40
+  - "#lore"
+last_updated: 2026-11-17T12:00:00
 ---
+
 # Description
-The Night was one of the three Bondsmith spren of Roshar, but left for Mythos, influencing it with the magic of Cultivation, without the bonds and oaths of Honor.
+The Night was one of the three Bondsmith spren of Roshar. Instead of remaining on Roshar, the Night left for the planet Mythos, influencing it with Cultivation's magic while lacking the formal bonds and oaths of Honor.
+
 # History
-Long ago, when Cultivation arrived on Roshar, she resonated with the Night's song that convinced her to stay on Roshar despite her original plan to find an uninhabited planet to settle on. The singers claimed the Wind and Stone, as well as spren, as their gods. As a result, the Night left Roshar to go to Mythos. Legends say that her tears for an ailing Mythian woman praying for her stillborn child when no one was listening granted an immaculate conception, and that child was loved and worshipped by all and became the founder of Nuria to protect it from the Fused.
+When Cultivation first arrived on Roshar, she resonated with the song of the Night, which influenced her to stay on Roshar rather than settling on an uninhabited world. The ancient singers revered the Wind, Stone, and spren as their gods. The Night eventually departed Roshar for Mythos. 
+
+Legend holds that her tears for an ailing Mythian woman—who prayed for a stillborn child—granted an immaculate conception. That child became the founder of the Nurian royal line, established to protect [[Nuria]] from the Fused. The primary purpose of this royal line is to "Nurture," and their blood is required to release or modify the leyline stones that stabilize Roshar's highstorms.
+
+# Connections
+- [[Fina]]: A descendant of the Nurian royal line (a descendant of Night).
+- [[Axindweth]]: Currently seeking to utilize the blood of the Night's descendants.
