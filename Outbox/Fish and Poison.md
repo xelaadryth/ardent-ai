@@ -1,0 +1,25 @@
+Integrate the following to the "Flora and Fauna" lore page, and reformat with sub-bullets for ease of reading. Remember NOT to remove any previously known information:
+
+	- Poisons
+		- Grita Spines - Ussed to make backbreaker powder made by drying and grinding the leaves for oil, consumable. Make saves every turn until you fail 3 times, DC 14 Athletics test
+		- Weepmoss Sap - Lait-lichen from damp cliff walls. Stinging tears (like onions), disadvantage on physical tests for a turn
+		- Fermented minktail reeds - Numbing anesthetic, slurred speech, could cause difficulty breathing/swallowing
+		- Ashbering Powder - popping mushroom spore that causes coughing and obscures vision in a 10x10 area
+		- Chulltick Bile - Greaser
+		- Spindleseed Extract - warms the body, causes sweating, excessive amounts can cause heart palpitations
+	- Fish
+		- Waterfall
+			- Foamfin - Char, silver-blue trout-like fish, cling to wet rocks, especially behind waterfalls
+			- Mistdarter - Loach, whisker-heavy for sifting sediment, bottom feeder, gray-brown for camouflage in shallows
+			- Anviljaw - Sculpin, Broad-headed ambush fish, known to crunch pebbles by accident. Its meat is a delicacy used for the dish "Forged Fish"
+		- Midriver
+			- Siltskaters - Gar, armored fish 2-3 feet (from Revolar)
+			- Threadtail - Minnows with ribbon-like tails
+			- Candlefish - Perch with amber gill spots
+		- Migratory (Diadromous)
+			- Tideclimbers - Salmonid, copper-scaled migratory runners that flop up. Delicious roe
+			- Saltback Eel - Inky black from ocean trenches, escapes nets easily
+			- Glasscales - Shad, paper-thin, sheds salty crust when coming back to freshwater
+		- Rare
+			- Kolgril - Purelake-only, not indigenous, brought by [[Axindweth]]. Very lucky, said to cure aching joints for a month, some measure of Fortune (invested fish)
+			- Cascade Cremling - Crayfish found in stone tunnels beneath waterfalls, the way they dissolve the stone filters out algae/detritus for them to feed on so they rarely surface, can find them if you crack open rocks

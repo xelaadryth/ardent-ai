@@ -19,8 +19,9 @@ Beneath its bright Vorin facade, Bodenar is secretly ruled by [[Grand Justicar M
 
 ### Around the City
 - **The Sun-Bleach & Pigment Quarries:** High, windy cliff ledges flanking the falls where indentured workers mine colorful mineral veins (cinnabar, ochre, lapis-stone) and tend massive silk drying racks.
-- **The Broken Wheel:** Fortified chull-yards and western gate guarding the beaten path to the Horneater Peaks. Controlled by Bloodmark thugs in city guard tabards; the primary entry point for Nurian gem smugglers and Unkalaki slave caravans.
-- **Northpier:** Shrouded northern river bends just past the city limits where river barges assemble before heading north toward the Alethi border, carrying Alethi uniform cloth materials.
+- **The Broken Wheel:** Fortified chull-yards and western gate guarding the beaten path to the Horneater Peaks. Controlled by Bloodmark thugs in city guard tabards
+- **Redpier:** Shrouded northern river bends just past the city limits where river barges assemble before heading north toward the Veden border, carrying Alethi uniform cloth materials. Has the Cinderslip.
+	- Also good fishing here, known for freshwater fish, migratory from the Herdazian Bay and the Steamwater Ocean to the north. Spring smelt is in season as well as other freshwater fish in a dish known as "Forged Fish", hot and spicy smelt
 - **Crem-Terraces:** Steep, stepped agricultural plots carved into the lower western foothills, irrigated by diverted waterfall runoff.
 
 ### Lower & Outer Districts

@@ -48,3 +48,4 @@ Freedom is not a destination, it is a never ending path that will be constantly 
 - [[Lady Piri Hadlis]] — An acquaintance in [[Revolar]] who provided a lead on [[Khria]].
 - Pom — Her loyal mink companion.
 - [[Tessitura]]: Collaborated with her to train the Reacher skirmishers.
+- [[Axindweth]] - strange visiting herbalist who stayed in the Purelake for a year or two, now in [[Bodenar]]

@@ -1,6 +1,6 @@
 ---
 type: npc
-status: active
+status: completed
 tags:
   - "#npc"
   - "#lighteyed"

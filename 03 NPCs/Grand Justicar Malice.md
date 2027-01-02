@@ -12,7 +12,7 @@ faction: "[[Bloodmarks]]"
 location: "[[Shadesmar]]"
 ---
 # Description
-Temeret Malice is a high-ranking Scadrian worldhopper and the primary commander of the [[Bloodmarks]] worldhopper fleet. She is a formidable Twinborn who utilizes the Metallic Arts to dominate the trade routes of [[Shadesmar]].
+Temeret Malice is a high-ranking Scadrian worldhopper and the primary commander of the [[Bloodmarks]] worldhopper fleet. She is a formidable Twinborn who utilizes the Metallic Arts to dominate the trade routes of [[Shadesmar]]. Also known as Mirelle Astavan in the court of Highprince Jal Malal.
 
 # Appearance
 Possesses Scadrian features (resembling Northern Rosharans) with red hair and cold, lightgray eyes. She wears high-collared, multi-pocketed Veden robes designed for carrying various metal vials and feruchemical bracers.

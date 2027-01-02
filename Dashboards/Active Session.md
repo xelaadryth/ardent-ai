@@ -1,7 +1,34 @@
 - Current Arc: [[04 Bodenar Arc]]
 - Last Session: [[033 Battle with Johb]]
 # Reminders
-- [[NPC Name Repository]], [[Minor NPCs]]
+- [[NPC Name Repository]], [[Minor NPCs]], [[Flora and Fauna]]
+- Museum
+	- Poisons
+		- Grita Spines - Backbreaker powder made by drying and grinding the leaves for oil, consumable. Make saves every turn until you fail 3 times, DC 14 Athletics test
+		- Weepmoss Sap - Lait-lichen from damp cliff walls. Stinging tears (like onions), disadvantage on physical tests for a turn
+		- Fermented minktail reeds - Numbing anesthetic, slurred speech, could cause difficulty breathing/swallowing
+		- Ashbering Powder - popping mushroom spore that causes coughing and obscures vision in a 10x10 area
+		- Chulltick Bile - Greaser
+		- Spindleseed Extract - warms the body, causes sweating, excessive amounts can cause heart palpitations
+	- Fish
+		- Waterfall
+			- Foamfin - Char, silver-blue trout-like fish, cling to wet rocks, especially behind waterfalls
+			- Mistdarter - Loach, whisker-heavy for sifting sediment, bottom feeder, gray-brown for camouflage in shallows
+			- Anviljaw - Sculpin, Broad-headed ambush fish, known to crunch pebbles by accident. Its meat is a delicacy used for the dish "Forged Fish"
+		- Midriver
+			- Siltskaters - Gar, armored fish 2-3 feet (from Revolar)
+			- Threadtail - Minnows with ribbon-like tails
+			- Candlefish - Perch with amber gill spots
+		- Migratory (Diadromous)
+			- Tideclimbers - Salmonid, copper-scaled migratory runners that flop up. Delicious roe
+			- Saltback Eel - Inky black from ocean trenches, escapes nets easily
+			- Glasscales - Shad, paper-thin, sheds salty crust when coming back to freshwater
+		- Rare
+			- Kolgril - Purelake-only, not indigenous, brought by [[Axindweth]]. Very lucky, said to cure aching joints for a month, some measure of Fortune (invested fish)
+			- Cascade Cremling - Crayfish found in stone tunnels beneath waterfalls, the way they dissolve the stone filters out algae/detritus for them to feed on so they rarely surface, can find them if you crack open rocks
+	- Food
+		- Forged Fish - Made of anviljaw, known for its unusually thick and chewy meat and crunchy edible soft spines that turn brittle when cooked at high heat. Usually served with spicy sauce
+		- Sevenspice Broth - Made with spindeseed pepper
 - Curses and swears
 	- "By the Stormfather above", "Storm it!", "Storms take you", "By the Tranquiline Halls", "What in Damnation"
 	- Rust and Ruin, rustin', by Harmony above, by the Thousand Eyes
@@ -46,14 +73,13 @@
 	- Atlas - News of a new member of the Skybreakers active in the area, hunting the Sons of Honor (killed Amaram)
 		- Distract [[Helaran]] nicknamed "Hel"
 		- Saw boats in the hidden cove but Unkalaki slaves were loading rocks (marble?), not themselves, weathered and chalky to be processed upriver and eventually exported via Steamwater Ocean
-	- Beric - Joining with Galan, staying out of the way in the town that doesn't like Shin
+	- Beric - Joining with Galan, staying out of the way in the town that doesn't like Shin. Mistakenly arrested for suspicion of being the Assassin in White, or targeted by hate crimes
 	- Gorlo - Scouting local criminals, small time street rats, organized groups had been crushed or recruited by the Bloodmarks months ago
 	- Renna - Local lighteyed circles, some kind of ball to celebrate some artifabrian thing but just an excuse to gather and party
 	- Varo - Checking the loyalty of former friends at the Quay. Famed lightship "The Night's Tide" set to arrive soon. Will go through the watergate to Malal's Palace
 	- Yerda - Running the front
 - In the streets:
 	- Parshmen, slaves, colorful fabrics and dyes
-	- Colorful street fresco on the stone walls
 - Places in [[Bodenar]], City of Colors
 	- Waterfalls from the mountains nearby behind the palace, rainbow can often be seen over the palace, painted in multiple colors.
 	- The Quay (Key, Kay, Kway) - Public docks, with a watergate that leads to Malal's Palace
@@ -90,49 +116,38 @@
 		- Watergate - Guard station manned by town guards loyal to the Bloodmarks
 	- The Royal Gathering
 		- [[Storied Steel Players]] performing [[1172-02-47 The Price of a Crown]]
-			- **[[03 NPCs/Dahmian|Dahmian]] - Gavilar**
-			- **Kortan - Blackthorn/Dalinar (The Heavy):** A former mercenary who acts as the troupe's combat choreographer and lead armored opponent.
-			- **Felis - Szeth (The Shadow):** An agile acrobat who plays the assassin, skilled in knife-work and deception.
-			- **Yessir - Sadeas (The Charming):** A friendly actor who provides the amicability.
-			- **Delsy - Linereader (The Herald):** Linereader that helps the actors practice. She's put out of her job by [[Hoid]] and just helps with lines.
+		- At the noble table they have Kolgril brought courtesy of [[Axindweth]] from the Purelake
 		- Highprince Jal Malal and those vying for his hand after his late wife passed
-			- Caelia Varn (pale gray) - Favored, well behaved and polite, very in control of herself, unreadable, demure, doesn't actually care for the Highprince at all but doing this out of obligation
-			- Laneal Morrinhom (sapphire blue) - Petty, out to get everyone, sees other women as threats, scarves
-			- Mirelle Astavan (emerald green) ([[Grand Justicar Malice]]) - Blunt, offensive, witty, intelligent, commanding, knuckles in her safehand pouch, from far to the southwest of Jah Keved
+			- Caelia Varn (emerald green) - Favored, well behaved and polite, very in control of herself, unreadable, demure, doesn't actually care for the Highprince at all but doing this out of obligation. Medium height, delicate
+			- Laneal Morrinhom (sapphire blue) - Petty, out to get everyone, sees other women as threats, scarves. Tall, beautiful
+			- Mirelle Astavan (light gray) ([[Grand Justicar Malice]]) - Blunt, offensive, witty, intelligent, commanding, knuckles in her safehand pouch, from far to the southwest of Jah Keved. Short, athletic
 				- Totty - Seeker (copper misting and tin ferring), Mirelle's first lady, middle aged, wears spectacles (pushes them up constantly) and closes her eyes when focusing, no combat abilities but sharp senses
 				- Bracken - Leader of her personal guard - Steelpusher
 				- Anvil - Second of her personal guard - Pewterarm (thug)
 		- Other royals
 			- Nan Bervastin Eltorel - tall, military looking, but kind of clueless
 			- Nan Vidirish Distra - reddish brown hair, heavyset, abrasive but caring
-			- Tet Elistel Geldis - short black hair, young and refined, older brother a philanderer and gambler, essentially ignored
+			- Tet Elistel Geldis - short black hair, young and refined and favored as heir, older brother a philanderer and gambler and thus essentially ignored as an heir
 - Rumors
 	- Herdazian prices for quarried stone are plummeting, not sure where they're getting it from but it's turning almost worthless
-	- A bunch of artifabrians are sailing UP the river without towlines; rumors of a Lightship with a famous Thaylen artifabrian (Higuma)
+	- A bunch of artifabrians are sailing against the river without towlines; rumors of a Stormlight-powered ship with a famous Thaylen artifabrian (Higuma)
 		- [[Higuma]] pretender with light-blue eyes, but Thaylen. Just a con artist trying to leech on her fame and steal the Nurian gems, but failed and got caught up in the act and is now kind of trapped. Real name is Ktska
 		- Aria ([[Khria]]) pretending to be an artifabrian but really just convinced the fake Higuma that a lady-in-waiting was useful to pretend to be more important when Higuma was discovered to be fake
 		- [[Vorn]] - Technical lead, but gullible and deferent to [[Higuma]], blinded by idol worship
 	- Repaint the palace again even though they just repainted it last year, dangerous and tiring work
-	- * Acting troupe (Storied Steel Players) is in town, a re-enactment of "Price of a Crown". With [[Hoid]] narrating and [[Dahmian]] acting as Gavilar, who only loses because of trickery with ropes.
-		- Hoid has the Sixth Word, and is right where he needs to be, bringing Dahmian
-	- * No [[Bloodmarks]] treachery in the area; it's home turf and they don't want to cause a ruckus, lots of spanreeds to send orders and people elsewhere up the river. Commonfolk just think that travel is dangerous in general.
-	- * [[Zabriel]] has been missing a long time, quirky merchant
-	- * Highprince Jal Mala hasn't been seen lately, staying in his palace with some foreign dignitaries, but spending a lot of money
-	- * Highprince Evinor in the west was assassinated by a short Shin man glowing and wearing white robes, who can run on walls. Just like the phantom murder of Gavilar 5 years ago (1167)
-	- * Slave trade in [[Bodenar]] is booming with Unkalaki, rumors say they are heathens who worship spirits and the Waters of Life instead of The Almighty.
+	- Highprince Evinor in the west was assassinated by a short Shin man glowing and wearing white robes, who can run on walls. Just like the phantom murder of Gavilar 5 years ago (1167)
+	- Slave trade in [[Bodenar]] is booming with Unkalaki, rumors say they are heathens who worship spirits and the Waters of Life instead of The Almighty.
 		- Slave ledgers have [[Mallow]] and [[Khria]]'s parents' names, never told her and said they were lost at sea traveling to the Reshi Isles to visit relatives. Sold to Thaylenah ships.
 		- Unkalaki relatives of [[Darren]]
-		- Alethi war-slaves [[Dillind]] and [[Tien]] (age 17)
+		- Alethi war-slaves [[Dillind]] and [[Tien]] (age 17), sold for cash by [[Amaram]]'s [[Advisor Ridius]], who replaced him as general and will advance to the Shattered Plains with the Sons of Honor
 		- Sold to the warcamps in the Shattered Plains
-	- * [[Beric Quinn]] and some other freedom fighters looking to free Unkalaki slaves and get them passage with a merchant caravan to the south, to Thaylenah. But they'd be branded. Maybe [[Beric Quinn]] mistaken for [[Szeth-son-son-Vallano]]
 - Quests
 	- [[Ghostbloods]] plan a heist on the [[1172-03-01 The Experimental Lightship]], which will go right to the Highprince's dock
 		- [[Vorn]] - sailed to [[Tomat]], took the lightship "New Dawn" to [[Bodenar]]; many refugees stayed in [[Tomat]] but some fled further into Jah Keved
 		- [[Higuma]] - the Thaylen fake is in [[Bodenar]], guest of [[Grand Justicar Malice]], real one is in Thaylenah and looks Alethi
 		- Some new blood for the job: [[Nathaniel]] who wants protection from an organization
 		- Deep cover agent named Aria ([[Khria]]) trying to sneak into the Jalace
-	- [[Beric Quinn]] trying to free Unkalaki slaves
-		- Alethi war prisoners (maybe [[Tien]] and [[Dillind]]?)
+	- [[Beric Quinn]] captured by anti-Shin guards, may need [[Kadas]]'s help to get info and free him from unlawful detainment
 - Jah Keved male titles:
 	- Nan, Tet, Asha, Van
 - Lore
@@ -140,7 +155,7 @@
 - [[Bloodmarks]] plans
 	- How do we get royal Nurian blood of Night? Strengthens Nurian gems so they don't shatter and can flare without cracking.
 		- Kidnap the king of Nuria?
-	- Use the Nurian gems to rip open the gates of Braize following the instructions of [[Axindweth]], a full Feruchemist and a member of the [[Bloodmarks]] that escapes with an important gemstone glowing a deep, blood-red light
+	- Use the Nurian gems to rip open the gates of Braize following the instructions of [[Axindweth]], a full Feruchemist and a member of the [[Bloodmarks]] that escapes with an important gemstone glowing a deep, blood-red light. Axindweth introduced the Nurian gems and set up the contracts, in exchange for manpower/labor on Roshar.
 		- Weight, speed, senses, strength, mental speed, warmth, memories, wakefulness, fortune, investiture (+2 ranks)
 
 - Level 8

@@ -85,4 +85,3 @@ Track a simple **Crowd Favor** pool (starting at `2`) across Scenes 1–4.
 	    - Mirelle - Fall back, this is dangerous, protect me
     - **Joven** demands the party use their "divine protection" to smite the assassin.
     - The party must choose: shield **Dahmian** and the troupe, evacuate panicking nobles (a huge beat for **Fina**’s Edgedancer ideals), or use the chaos to strike deeper into **Jal Malal’s Palace** before **Bloodmarks** lieutenants lock down the doors.
-    - 
