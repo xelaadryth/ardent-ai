@@ -1,1 +1,0 @@
-I have integrated the new fauna and poison information into the 'Flora and Fauna' page, categorizing them under 'Medicine & Substances' and 'Fish' with structured sub-bullets.
