@@ -1,34 +1,7 @@
 - Current Arc: [[04 Bodenar Arc]]
 - Last Session: [[033 Battle with Johb]]
 # Reminders
-- [[NPC Name Repository]], [[Minor NPCs]], [[Flora and Fauna]]
-- Museum
-	- Poisons
-		- Grita Spines - Backbreaker powder made by drying and grinding the leaves for oil, consumable. Make saves every turn until you fail 3 times, DC 14 Athletics test
-		- Weepmoss Sap - Lait-lichen from damp cliff walls. Stinging tears (like onions), disadvantage on physical tests for a turn
-		- Fermented minktail reeds - Numbing anesthetic, slurred speech, could cause difficulty breathing/swallowing
-		- Ashbering Powder - popping mushroom spore that causes coughing and obscures vision in a 10x10 area
-		- Chulltick Bile - Greaser
-		- Spindleseed Extract - warms the body, causes sweating, excessive amounts can cause heart palpitations
-	- Fish
-		- Waterfall
-			- Foamfin - Char, silver-blue trout-like fish, cling to wet rocks, especially behind waterfalls
-			- Mistdarter - Loach, whisker-heavy for sifting sediment, bottom feeder, gray-brown for camouflage in shallows
-			- Anviljaw - Sculpin, Broad-headed ambush fish, known to crunch pebbles by accident. Its meat is a delicacy used for the dish "Forged Fish"
-		- Midriver
-			- Siltskaters - Gar, armored fish 2-3 feet (from Revolar)
-			- Threadtail - Minnows with ribbon-like tails
-			- Candlefish - Perch with amber gill spots
-		- Migratory (Diadromous)
-			- Tideclimbers - Salmonid, copper-scaled migratory runners that flop up. Delicious roe
-			- Saltback Eel - Inky black from ocean trenches, escapes nets easily
-			- Glasscales - Shad, paper-thin, sheds salty crust when coming back to freshwater
-		- Rare
-			- Kolgril - Purelake-only, not indigenous, brought by [[Axindweth]]. Very lucky, said to cure aching joints for a month, some measure of Fortune (invested fish)
-			- Cascade Cremling - Crayfish found in stone tunnels beneath waterfalls, the way they dissolve the stone filters out algae/detritus for them to feed on so they rarely surface, can find them if you crack open rocks
-	- Food
-		- Forged Fish - Made of anviljaw, known for its unusually thick and chewy meat and crunchy edible soft spines that turn brittle when cooked at high heat. Usually served with spicy sauce
-		- Sevenspice Broth - Made with spindeseed pepper
+- [[NPC Name Repository]], [[Minor NPCs]], [[Flora and Fauna]], [[Food of Roshar]]
 - Curses and swears
 	- "By the Stormfather above", "Storm it!", "Storms take you", "By the Tranquiline Halls", "What in Damnation"
 	- Rust and Ruin, rustin', by Harmony above, by the Thousand Eyes
@@ -148,14 +121,14 @@
 		- Some new blood for the job: [[Nathaniel]] who wants protection from an organization
 		- Deep cover agent named Aria ([[Khria]]) trying to sneak into the Jalace
 	- [[Beric Quinn]] captured by anti-Shin guards, may need [[Kadas]]'s help to get info and free him from unlawful detainment
+	- [[Axindweth]] tries to get some of [[Fina]]'s blood, as a healer or herbalist
 - Jah Keved male titles:
 	- Nan, Tet, Asha, Van
 - Lore
 	- [[Nurian Gems]]
 - [[Bloodmarks]] plans
 	- How do we get royal Nurian blood of Night? Strengthens Nurian gems so they don't shatter and can flare without cracking.
-		- Kidnap the king of Nuria?
-	- Use the Nurian gems to rip open the gates of Braize following the instructions of [[Axindweth]], a full Feruchemist and a member of the [[Bloodmarks]] that escapes with an important gemstone glowing a deep, blood-red light. Axindweth introduced the Nurian gems and set up the contracts, in exchange for manpower/labor on Roshar.
+	- Use the Nurian gems destablize the Highstorm by corrupting one of the 10 leyline Stones of Honor following the instructions of [[Axindweth]], a full Feruchemist and a sponsor of the [[Bloodmarks]] that escapes with an important gemstone glowing a deep, blood-red light. Axindweth introduced the Nurian gems and set up the contracts, in exchange for manpower/labor on Roshar.
 		- Weight, speed, senses, strength, mental speed, warmth, memories, wakefulness, fortune, investiture (+2 ranks)
 
 - Level 8
@@ -175,6 +148,9 @@
 	- [[Varo Four-Knives]] - Party
 	- [[Gorlo]] - Party
 	- [[Atlas]] - Party (NEW)
+	- [[Beric Quinn]] - Party
+	- [[03 NPCs/Dahmian|Dahmian]] - [[Storied Steel Players]]
+	- 
 
 - Spanreed
 	- Devotary Ward - 

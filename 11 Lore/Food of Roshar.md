@@ -41,6 +41,10 @@ Alethi cuisine is strictly divided between "men's food" (spicy and savory) and "
 ## Jah Keved
 Veden cuisine is often viewed as more refined and traditional, placing a higher emphasis on complex stews and the subtle flavoring of soulcast grains. It is even stricter on the rigid gender-based spice divide found in Alethkar.
 
+- Bodenar
+	- Sevenspice Broth - Made with spindleseed peppercorns
+	- Forged Fish - Made of anviljaw, known for its unusually thick and chewy meat and crunchy edible soft spines that turn brittle when cooked at high heat. Usually served with spicy sauce, from Redpier
+
 ## Horneater Peaks
 Unkalaki cuisine is famously robust and challenging for outsiders. Because Horneaters possess stronger molars, they often consume the shells and carapaces of crustaceans. Their food is extremely spicy, often utilizing peppers grown in the warm volcanic soil near the Peaks.
 

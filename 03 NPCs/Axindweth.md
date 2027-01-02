@@ -15,7 +15,7 @@ A mysterious worldhopping herbalist who traveled to the Purelake nine years ago,
 She carries herself with a worldly, knowledgeable air and is known for possessing strange foreign candies and medicinal items not common to Roshar.
 
 # Background
-After spending a year in the Purelake, where she requested rare fish and relics from [[Mallow]], she departed. She has since surfaced in [[Bodenar]], where she is searching for one of the ten leyline stones that stabilize the highstorms. Her goal is to release or modify these stones using the blood of a true descendant of [[Night]], such as [[Fina]].
+After spending a year in the Purelake, where she requested rare fish and relics from [[Mallow]], she departed. She has since surfaced in [[Bodenar]], where she is searching for one of the ten leyline stones that stabilize the highstorms. Her goal is to release or modify these stones using the blood of a true descendant of [[Night]], such as [[Fina]]. She hires the [[Bloodmarks]] using spheres, contract negotiations with off-world contacts for Nurian gem transport, in return for manpower on Roshar.
 
 # Goals
 - Excavate ruins beneath [[Jal Malal's Palace]].
