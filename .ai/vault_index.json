@@ -311,7 +311,7 @@
       "status": "active",
       "links": [
         "[[Kun'ahu]]",
-        "[[1172-02-22 Saving Jory]]",
+        "[[1172-02-21 Saving Jory]]",
         "[[Tash The Hound]]",
         "[[Nolnin]]",
         "[[03 NPCs/Tarsht-son-Naszt]]",
@@ -382,7 +382,9 @@
         "[[Rekka]]",
         "[[Shadesmar]]",
         "[[Lady Piri Hadlis]]",
-        "[[Tessitura]]"
+        "[[Tessitura]]",
+        "[[Axindweth]]",
+        "[[Bodenar]]"
       ],
       "tags": [
         "#player",
@@ -500,7 +502,7 @@
     },
     "Amaram": {
       "type": "npc",
-      "status": "active",
+      "status": "completed",
       "links": [
         "[[Sadeas Princedom]]",
         "[[Tomat]]",
@@ -1536,7 +1538,7 @@
         "[[Bloodmarks]]",
         "[[Revolar]]",
         "[[Ghostbloods]]",
-        "[[1172-02-22 Saving Jory]]",
+        "[[1172-02-21 Saving Jory]]",
         "[[Johb]]",
         "[[Jory Spadis]]"
       ],
@@ -1629,7 +1631,7 @@
         "[[Revolar]]",
         "[[Slipmarket]]",
         "[[020 Warehouse Rescue]]",
-        "[[1172-02-22 Saving Jory]]",
+        "[[1172-02-21 Saving Jory]]",
         "[[Galeth-son-Thald]]",
         "[[Renna Palir]]"
       ],
@@ -2208,7 +2210,7 @@
         "[[N'tal]]",
         "[[Arbiter Jalis]]",
         "[[1172-02-19 The Foundry Chase]]",
-        "[[1172-02-22 Saving Jory|Abandoned Docks]]",
+        "[[1172-02-21 Saving Jory|Abandoned Docks]]",
         "[[Darkstone Forest]]",
         "[[Knights of Dusk]]",
         "[[Kuma]]",
@@ -3358,20 +3360,6 @@
       ],
       "last_updated": "2026-05-16T16:00:00"
     },
-    "Storied Steel Players": {
-      "type": "faction",
-      "status": "active",
-      "links": [
-        "[[Bodenar]]",
-        "[[Hoid]]",
-        "[[Dahmian]]"
-      ],
-      "tags": [
-        "#faction",
-        "#performance"
-      ],
-      "last_updated": "2026-07-28T12:00:00"
-    },
     "The Set": {
       "type": "faction",
       "status": "active",
@@ -4517,7 +4505,7 @@
       ],
       "last_updated": "2026-06-16T16:00:00"
     },
-    "1172-02-22 Saving Jory": {
+    "1172-02-21 Saving Jory": {
       "type": "event",
       "status": "completed",
       "links": [
@@ -4595,7 +4583,7 @@
       ],
       "last_updated": "2026-06-15T10:00:00"
     },
-    "1172-02-38 Arriving in Rekka": {
+    "1172-02-35 Arriving in Rekka": {
       "type": "event",
       "status": "completed",
       "links": [],
@@ -4606,7 +4594,18 @@
       ],
       "last_updated": "2026-07-28T12:00:00"
     },
-    "1172-02-40 The Rekka Ship Hijack": {
+    "1172-02-36 Passing Through Mother's Gate": {
+      "type": "event",
+      "status": "completed",
+      "links": [],
+      "tags": [
+        "#event",
+        "#shadesmar",
+        "#haka_alaku"
+      ],
+      "last_updated": "2026-07-28T12:00:00"
+    },
+    "1172-02-36 The Rekka Ship Hijack": {
       "type": "event",
       "status": "completed",
       "links": [
@@ -4626,18 +4625,7 @@
       ],
       "last_updated": "2026-07-10T12:00:00"
     },
-    "1172-02-41 Passing Through Mother's Gate": {
-      "type": "event",
-      "status": "completed",
-      "links": [],
-      "tags": [
-        "#event",
-        "#shadesmar",
-        "#haka_alaku"
-      ],
-      "last_updated": "2026-07-28T12:00:00"
-    },
-    "1172-02-45 Fighting Johb": {
+    "1172-02-38 Fighting Johb": {
       "type": "event",
       "status": "completed",
       "links": [],
@@ -4648,7 +4636,7 @@
       ],
       "last_updated": "2026-07-28T12:00:00"
     },
-    "1172-02-50 Arrive at Bodenar": {
+    "1172-02-42 Arrive at Bodenar": {
       "type": "event",
       "status": "active",
       "links": [],
@@ -4656,6 +4644,15 @@
         "#event"
       ],
       "last_updated": "2026-11-16T23:50:25"
+    },
+    "1172-02-47 The Price of a Crown": {
+      "type": "event",
+      "status": "active",
+      "links": [],
+      "tags": [
+        "#event"
+      ],
+      "last_updated": "2026-12-30T09:23:53"
     },
     "1172-03-01 The Experimental Lightship": {
       "type": "event",
@@ -5024,6 +5021,23 @@
         "#shadesmar"
       ],
       "last_updated": "2026-06-15T10:00:00"
+    },
+    "Storied Steel Players": {
+      "type": "lore",
+      "status": "active",
+      "links": [
+        "[[Bodenar]]",
+        "[[1172-02-47 The Price of a Crown]]",
+        "[[Joven]]",
+        "[[Hoid]]",
+        "[[Dahmian]]"
+      ],
+      "tags": [
+        "#lore",
+        "#troupe",
+        "#bodenar"
+      ],
+      "last_updated": "2026-07-28T12:00:00"
     },
     "Tablet of Eleven Cities": {
       "type": "lore",
